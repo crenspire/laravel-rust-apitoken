@@ -1,0 +1,30 @@
+[package]
+name = "crenspire-apitoken"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/crenspire/laravel-rust-apitoken"
+description = "Personal access tokens for Laravel Rust APIs, in the spirit of Laravel Sanctum: hashed tokens, abilities, expiry, and a request guard."
+keywords = ["laravel", "api-token", "sanctum", "authentication", "bearer"]
+categories = ["web-programming", "authentication"]
+readme = "README.md"
+include = ["src/**", "database/migrations/**", "build.rs", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "crenspire_apitoken"
+
+[dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+subtle = "2"
+thiserror = "2"
+
+[dev-dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt"] }

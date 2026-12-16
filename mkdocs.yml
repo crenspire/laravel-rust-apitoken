@@ -1,0 +1,48 @@
+site_name: "API Tokens for Laravel Rust"
+site_description: "Personal access tokens for Laravel Rust APIs, in the spirit of Laravel Sanctum: hashed tokens, abilities, expiry, and a request guard."
+site_url: "https://crenspire.github.io/laravel-rust-apitoken/"
+repo_url: "https://github.com/crenspire/laravel-rust-apitoken"
+repo_name: "crenspire/laravel-rust-apitoken"
+edit_uri: ""
+copyright: "MIT License · crenspire"
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: red
+      accent: red
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: red
+      accent: red
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - github-callouts
+  - attr_list
+  - tables
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+
+nav:
+  - Guide: index.md
+  - API reference: "https://crenspire.github.io/laravel-rust-apitoken/api/crenspire_apitoken/"
+  - "Also for Laravel Go": "https://crenspire.github.io/laravel-go-apitoken/"
