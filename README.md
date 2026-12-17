@@ -1,7 +1,7 @@
 # API Tokens
 
 <!-- crenspire:header -->
-![Laravel Rust 0.3](https://img.shields.io/badge/Laravel%20Rust-0.3-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Laravel Rust 0.4](https://img.shields.io/badge/Laravel%20Rust-0.4-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Go: [crenspire/laravel-go-apitoken](https://github.com/crenspire/laravel-go-apitoken).
 
@@ -11,7 +11,7 @@ Also available for Laravel Go: [crenspire/laravel-go-apitoken](https://github.co
 Personal access tokens for [Laravel Rust](https://github.com/laravel/rust-framework) APIs, in the spirit of Laravel Sanctum's API tokens.
 
 > [!NOTE]
-> Laravel Rust is in beta. This crate targets `laravel-rust` 0.3 and may need changes when the framework releases breaking changes.
+> Laravel Rust is in beta. This crate targets `laravel-rust` 0.4 and may need changes when the framework releases breaking changes.
 
 The table (`personal_access_tokens`), its columns, the migration name and the environment variables match the Laravel Go package [`github.com/crenspire/laravel-go-apitoken`](https://github.com/crenspire/laravel-go-apitoken), so both stacks can share one database.
 

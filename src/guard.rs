@@ -76,7 +76,7 @@ impl<U> fmt::Debug for TokenGuard<U> {
 impl<U: Model + Authenticatable> RequestGuard for TokenGuard<U> {
     type User = U;
 
-    async fn user(&self, request: &Request) -> laravel::Result<Option<U>> {
+    async fn user(&self, request: &mut Request) -> laravel::Result<Option<U>> {
         let Some(plain) = request.bearer_token().map(str::to_owned) else {
             return Ok(None);
         };
@@ -99,8 +99,7 @@ impl<U: Model + Authenticatable> RequestGuard for TokenGuard<U> {
             tokens::touch(token.id, now).await?;
             token.last_used_at = Some(now);
         }
-        // The guard can't attach the token to the request in Laravel Rust 0.3 (it only reads it),
-        // so `CurrentToken` looks the token up again from the same header.
+        // `CurrentToken` looks the token up again from the same header, so the guard doesn't keep it.
         let _ = token;
 
         Ok(Some(user))
